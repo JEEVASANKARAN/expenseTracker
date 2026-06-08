@@ -1,0 +1,13 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Environment files — never commit secrets
+server/.env
+
+# Vite build output
+client/dist/
+
+# OS
+.DS_Store
+Thumbs.db
